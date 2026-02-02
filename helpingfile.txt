@@ -1,0 +1,14 @@
+CONTEXT 7 MCP SERVER
+
+https://github.com/upstash/context7?tab=readme-ov-file
+
+github MCP SERVER
+https://github.com/github/github-mcp-server
+
+ claude mcp add --transport http github https://api.githubcopilot.com/mcp/ --header "Authorization: Bearer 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"
+
+
+command for run
+
+claude mcp add --transport http context7 https://mcp.context7.com/mcp \ --header "Header-Name: ctx7sk-02c15856-120b-45c4-b675-a39601281538"
+
